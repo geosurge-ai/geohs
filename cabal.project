@@ -1,0 +1,28 @@
+packages: .
+
+-- Per-project, sandboxed store (isolates builds from global ~/.cabal/store)
+store-dir: dist-newstyle/store
+
+-- Use the latest package index available locally (no index-state pin)
+
+-- Avoid environment files noise
+write-ghc-environment-files: never
+
+-- Keep solver deterministic and conservative
+solver: modular
+reorder-goals: False
+allow-newer: False
+
+-- Speed up CI/local builds; docs aren't needed for binaries
+documentation: False
+
+source-repository-package
+  type: git
+  location: git@github.com:geosurge-ai/pandoc-command-simple.git
+  branch: main
+
+source-repository-package
+  type: git
+  location: git@github.com:geosurge-ai/haskllm.git
+  branch: main
+
