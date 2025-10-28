@@ -43,7 +43,7 @@
               hsPkgs.hoogle
               hsPkgs.cabal-gild
               pandoc
-              poppler_utils
+              poppler-utils
               # lhs2tex # broken in nixpkgs 20251024
 
               # Essential tools
